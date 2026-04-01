@@ -8,6 +8,10 @@
   "exports": {
     ".": "./dist/index.mjs",
     "./errors": "./dist/util/errors.mjs",
+    "./config": "./dist/config/index.mjs",
+    "./rovo": "./dist/rovo/index.mjs",
+    "./remote": "./dist/forge/remote/index.mjs",
+    "./remote/jwt": "./dist/forge/remote/jwt.mjs",
     "./package.json": "./package.json"
   },
   "types": "./dist/index.d.mts",

@@ -24,7 +24,7 @@ export type {
   JwtHeader,
   JwtPayload,
   JwtToken,
-} from "./forge/remote";
+} from "./forge/remote/index";
 // Re-export Forge Remote JWT utilities
 export {
   createJwksKeyStore,
@@ -35,7 +35,7 @@ export {
   validateAuthHeader,
   verifyAndParseJwt,
   verifyJwt,
-} from "./forge/remote";
+} from "./forge/remote/index";
 // Atlassian Cloud utilities
 export { extractCloudId } from "./cloud/site";
 
@@ -99,3 +99,27 @@ export {
 // Re-export utility error handling
 export type { ProblemDetails, Result } from "./util/errors";
 export { StandardError, err, ok } from "./util/errors";
+
+// Re-export configuration utility (schema-builder, resolver, Forge KVS adapter)
+export {
+  fc,
+  getFieldNames,
+  isSecretField,
+  getSchemaMetadata,
+  getConfigValue,
+  getConfigValueWithSource,
+  getAllConfigValues,
+  getAllConfigValuesWithSource,
+  setConfigValues,
+  deleteConfigValue,
+  createForgeKvsStore,
+  listStoredConfigKeys,
+} from "./config/index";
+export type {
+  Schema,
+  SchemaField,
+  SchemaFieldMetadata,
+  ConfigStore,
+  ConfigSource,
+  ConfigValueWithSource,
+} from "./config/index";
