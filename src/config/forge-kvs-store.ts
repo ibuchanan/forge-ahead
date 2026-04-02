@@ -37,8 +37,17 @@ const SECRET_VALUE_PREFIX = "secret:";
  * Create a {@link ConfigStore} backed by Forge's built-in KV storage.
  *
  * The returned store uses `.asApp()` scope automatically (Forge KVS always
- * operates with app-level auth), so no additional scope declarations are
- * needed in your manifest.
+ * operates with app-level auth).
+ *
+ * **IMPORTANT:** Your app's `manifest.yml` must declare the `storage:app`
+ * scope, or Forge will reject storage calls at runtime with:
+ * "Request principal is not authorized to use storage resource".
+ *
+ * ```yaml
+ * permissions:
+ *   scopes:
+ *     - storage:app
+ * ```
  *
  * @returns A `ConfigStore` instance ready for use with the resolver functions.
  */

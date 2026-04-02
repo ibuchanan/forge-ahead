@@ -15,6 +15,25 @@
     "./package.json": "./package.json"
   },
   "types": "./dist/index.d.mts",
+  "typesVersions": {
+    "*": {
+      "errors": [
+        "./dist/util/errors.d.mts"
+      ],
+      "config": [
+        "./dist/config/index.d.mts"
+      ],
+      "rovo": [
+        "./dist/rovo/index.d.mts"
+      ],
+      "remote": [
+        "./dist/forge/remote/index.d.mts"
+      ],
+      "remote/jwt": [
+        "./dist/forge/remote/jwt.d.mts"
+      ]
+    }
+  },
   "bin": {
     "actiontypes": "./dist/actiontypes.mjs"
   },
